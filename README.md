@@ -6,8 +6,8 @@
 
 - **설치 패키지 (ZIP · Windows 10/11 64비트)**: [Pigmenta-Trial-28.5.0-Setup-win-x64.zip](https://github.com/wkdtjd0303-bit/pigmenta-trial/releases/download/v28.5.0-trial/Pigmenta-Trial-28.5.0-Setup-win-x64.zip) (78.3 MB)
 - **버전**: `28.5.0` (14일 체험판 전용)
-- **ZIP SHA-256**: `3c62aad7c7ea17a148e18cb3f7d743eee57dd3304d372fa307e40eca8d23f5f0`
-- **내부 설치 파일 SHA-256** (`Pigmenta-Trial-28.5.0-Setup-x64.exe`): `0a94873573a9e9db3a659ec78966b405c502e41fca14ebc585f886df9854b67f`
+- **ZIP SHA-256**: `96cfe93b3d09e104b2090a8d62233715ffc7d3f8046f6a9dce3aedc7ee9b20cd`
+- **내부 설치 파일 SHA-256** (`Pigmenta-Trial-28.5.0-Setup-x64.exe`): `0676cb5f07fb047e24acb2a1a81699e41921bc5d698cd5924f94ceaa7b6e209d`
 
 ## 설치 및 실행 방법
 
