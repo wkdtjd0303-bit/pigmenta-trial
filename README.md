@@ -6,8 +6,8 @@
 
 - **설치 패키지 (ZIP · Windows 10/11 64비트)**: [Pigmenta-Trial-28.5.0-Setup-win-x64.zip](https://github.com/wkdtjd0303-bit/pigmenta-trial/releases/download/v28.5.0-trial/Pigmenta-Trial-28.5.0-Setup-win-x64.zip) (78.3 MB)
 - **버전**: `28.5.0` (14일 체험판 전용)
-- **ZIP SHA-256**: `3aa161b4c8ef5756abb1769641941803b7e0d3bb597e0fc9431c55b45fece67b`
-- **내부 설치 파일 SHA-256** (`Pigmenta-Trial-28.5.0-Setup-x64.exe`): `c7520c87f727024dff0df17a92c54e17a7d9536603c27d15b7f76180325267e9`
+- **ZIP SHA-256**: `24cdb357faa73219dda2fe7af3c245af2b9dfd9ef68ce2ee37ac8da40b4bc1c4`
+- **내부 설치 파일 SHA-256** (`Pigmenta-Trial-28.5.0-Setup-x64.exe`): `9a464fbf605ea7ef853dcfee6d5200c1e2e61f9c3e0e8b3abff07cceadbeb98a`
 
 ## 설치 및 실행 방법
 
@@ -19,6 +19,6 @@
 ## 체험판 안내
 
 - **설치형 전용**: 별도 웹 브라우저나 포터블 실행 방식이 아닌, Windows 설치형 데스크톱 앱으로 동작합니다.
-- **14일 전체 기능 체험**: 첫 실행일로부터 14일 동안 모든 편집 기능을 사용할 수 있습니다.
-- **체험판 전용 빌드**: 이 배포본은 14일 체험 전용으로 고정되어 있으며, 제품 키 입력이나 영구 라이선스 전환을 지원하지 않습니다.
+- **14일 체험 키 인증**: 발급받은 14일 체험 키(`PIGM-T-...`)를 입력하면 14일 동안 모든 편집 기능을 사용할 수 있습니다.
+- **체험판 전용 빌드**: 이 배포본은 14일 체험 키 전용으로 고정되어 있으며, 정품 키(`PIGM-P-/S-...`) 입력을 통한 영구 라이선스 전환을 지원하지 않습니다.
 - **오프라인 로컬 처리**: 모든 작업 파일과 설정은 사용자 PC 내부에만 저장됩니다.
