@@ -1,2 +1,2 @@
-24cdb357faa73219dda2fe7af3c245af2b9dfd9ef68ce2ee37ac8da40b4bc1c4  Pigmenta-Trial-28.5.0-Setup-win-x64.zip
-9a464fbf605ea7ef853dcfee6d5200c1e2e61f9c3e0e8b3abff07cceadbeb98a  Pigmenta-Trial-28.5.0-Setup-x64.exe
+9ab633654dfdea0017a0f9eb5ea88f2178cd367ecb270da7064f33759618f6ae  Pigmenta-Trial-28.5.0-Setup-win-x64.zip
+8969dd92ae5595ca420f504a71199f73dd9f788c51a945a11bc4ce154a2ac40d  Pigmenta-Trial-28.5.0-Setup-x64.exe
