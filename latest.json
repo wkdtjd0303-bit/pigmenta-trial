@@ -1,0 +1,14 @@
+{
+  "version": "28.5.0",
+  "releasedAt": "2027-01-01T09:11:22.436Z",
+  "notes": [
+    "Pigmenta 28.5.0 통합 릴리스",
+    "7일 무료 체험 및 제품 키 정품 인증 통합 지원",
+    "최신 기능 개선 및 안정성 패치가 포함되어 있습니다."
+  ],
+  "downloadUrl": "https://github.com/wkdtjd0303-bit/pigmenta-trial/releases/download/v28.5.0/Pigmenta-28.5.0-Setup-x64.exe",
+  "releasePageUrl": "https://github.com/wkdtjd0303-bit/pigmenta-trial/releases/tag/v28.5.0",
+  "sha256": "8bc4c64d1053f1fdd18819f91fb700e647376f3f6f335268a71441a652180633",
+  "sizeBytes": 81985685,
+  "mandatory": false
+}
